@@ -20,11 +20,11 @@ editions:
   label: 【四部全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR5c0076_000.yaml, hash: 'sha256:47b697d2fb4695ceb3014d55db9c370d39d0cba81f3b9b4bec425d8f3c78c957'}
-  - {seq: 1, filename: KR5c0076_001.yaml, hash: 'sha256:5b922af0004d1ee288bd1bdcdfa1946fa4d2047d189ec560e1f5c260eb14fb4b'}
+  - {seq: 0, filename: KR5c0076_000.yaml, hash: 'sha256:67c6ff2eeff914316112b71806c9cf9f3e69c988e081e6a273ff3d63a0da6faf'}
+  - {seq: 1, filename: KR5c0076_001.yaml, hash: 'sha256:70511962c6df6afedbe01cc5914f82cd01359796e8472a8eaee7eb83d3cf3290'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5c0076_000.markers.yaml, hash: 'sha256:9e823b6a6cddd2877329534973c7ed973017c26d3a38b0d60e0b869fbbfeefc0'}
-  - {seq: 1, role: markers, filename: assets/KR5c0076_001.markers.yaml, hash: 'sha256:fc03ccbb274bc3120662a64150466d128b34281897d7af01f7988c936b1ded9a'}
+  - {seq: 0, role: markers, filename: assets/KR5c0076_000.markers.yaml, hash: 'sha256:94cf7e15a8bfab91260d59aded25d41b7f589617d0993fcd561ae7a02951c03e'}
+  - {seq: 1, role: markers, filename: assets/KR5c0076_001.markers.yaml, hash: 'sha256:3bfa0d97ea8abaf07eddaad12f19cb67c202016cf957f7749df1f59c8d69f3a5'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,4 @@ table_of_contents:
   label: 道德寶章
   type: section
   level: 1
-hash: sha256:094718c47ae6b48f4edf8109e9b9f0f3ff6bd4517b4cc5a4c4dbb7f627939a3d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:42e4f5ede84ad59947baa4c93d657ad4ceb0d3b61807f714d3c151baba9a54ea
