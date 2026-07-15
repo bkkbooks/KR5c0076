@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5c0076/v1
 canonical_location: https://kanripo.org/bkk/KR5c0076/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 道德寶章
   date: '2015-08-24 23:42:52.769502'
@@ -20,11 +20,11 @@ editions:
   label: 【四部全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR5c0076_000.yaml, hash: 'sha256:67c6ff2eeff914316112b71806c9cf9f3e69c988e081e6a273ff3d63a0da6faf'}
-  - {seq: 1, filename: KR5c0076_001.yaml, hash: 'sha256:70511962c6df6afedbe01cc5914f82cd01359796e8472a8eaee7eb83d3cf3290'}
+  - {seq: 0, filename: KR5c0076_000.yaml, hash: 'sha256:70d906097fd8056b2a79be28597a882e8707cb246d27615f9d94ddae17c8db2a'}
+  - {seq: 1, filename: KR5c0076_001.yaml, hash: 'sha256:60791e939eca1b144e0154895e19ef18651def2ded81345ff27afcf43e140b61'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5c0076_000.markers.yaml, hash: 'sha256:94cf7e15a8bfab91260d59aded25d41b7f589617d0993fcd561ae7a02951c03e'}
-  - {seq: 1, role: markers, filename: assets/KR5c0076_001.markers.yaml, hash: 'sha256:3bfa0d97ea8abaf07eddaad12f19cb67c202016cf957f7749df1f59c8d69f3a5'}
+  - {seq: 0, role: markers, filename: assets/KR5c0076_000.markers.yaml, hash: 'sha256:ee8d33b3eca2d48cce427e1e57f5649175899b6d8a3e8a3d59eb5640b5aaea03'}
+  - {seq: 1, role: markers, filename: assets/KR5c0076_001.markers.yaml, hash: 'sha256:c7d68aa35d675f8320c9fbd324b13c643e8549084d22899a780b2dcf48ad52d2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,4 +46,7 @@ table_of_contents:
   label: 道德寶章
   type: section
   level: 1
-hash: sha256:42e4f5ede84ad59947baa4c93d657ad4ceb0d3b61807f714d3c151baba9a54ea
+hash: sha256:d50ca9887474a1e3d313bdf39838a635781fe6302403230c1a184308d3be5dc5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
