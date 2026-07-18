@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR5c0076_000.yaml, hash: 'sha256:70d906097fd8056b2a79be28597a882e8707cb246d27615f9d94ddae17c8db2a'}
   - {seq: 1, filename: KR5c0076_001.yaml, hash: 'sha256:60791e939eca1b144e0154895e19ef18651def2ded81345ff27afcf43e140b61'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5c0076_000.markers.yaml, hash: 'sha256:ee8d33b3eca2d48cce427e1e57f5649175899b6d8a3e8a3d59eb5640b5aaea03'}
-  - {seq: 1, role: markers, filename: assets/KR5c0076_001.markers.yaml, hash: 'sha256:c7d68aa35d675f8320c9fbd324b13c643e8549084d22899a780b2dcf48ad52d2'}
+  - {seq: 0, role: markers, filename: assets/KR5c0076_000.markers.yaml, hash: 'sha256:d941d90871326b9b0415c33bc424f39d7f2e1e6df4b3a4c730bc22314d1d8e5f'}
+  - {seq: 1, role: markers, filename: assets/KR5c0076_001.markers.yaml, hash: 'sha256:a8101de8c03cfd08e3d32f9f3c94a1a6645c809d89f0c9d0e752e40b87171ba7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 道德寶章
   type: section
   level: 1
-hash: sha256:d50ca9887474a1e3d313bdf39838a635781fe6302403230c1a184308d3be5dc5
+hash: sha256:f7236770c3c91233702e790f3018df21bfb18921d2d7696c894d0963001cf3d8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

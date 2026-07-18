@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR5c0076_000-WYG.yaml, hash: 'sha256:37f33f28dc46b59e4d31f7fc2c4c8bc4f4466c4b2a3c7f5935137cf7a26f49a7'}
   - {seq: 1, filename: KR5c0076_001-WYG.yaml, hash: 'sha256:b3a4893281df663177c705ec01df03a20f2b6d5d286afd2dfa6e3fa06e38151e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5c0076_000-WYG.markers.yaml, hash: 'sha256:d99d807bc1f16cdc80951f587efa3c166522f3f650f2d50a389f39b529a14b2d'}
-  - {seq: 1, role: markers, filename: assets/KR5c0076_001-WYG.markers.yaml, hash: 'sha256:88798b0c3f11bb998e93c61b0fdcf3f2bd872146a820cf529559122a19448933'}
+  - {seq: 0, role: markers, filename: assets/KR5c0076_000-WYG.markers.yaml, hash: 'sha256:c9705b4501f88c4729ffb5fe353e2a51bfe72aa9431de416d092ea7933bd5de0'}
+  - {seq: 1, role: markers, filename: assets/KR5c0076_001-WYG.markers.yaml, hash: 'sha256:51dc62582c216869c1926b3583b491ecb96b5be9a5e61d3e716251d28794013e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 道德寶章
   type: section
   level: 1
-hash: sha256:1df4e9dfdcd9fb3f4fd18c77bc07bc2e998d4ca563974d11dbbba81a72c85b33
+hash: sha256:7c93119258fc330fda967b28be1483c47d5257c7cf6cdbc7c683a99db1164aaa
